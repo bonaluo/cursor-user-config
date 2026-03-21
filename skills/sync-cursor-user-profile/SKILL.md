@@ -28,12 +28,13 @@ description: 将本机 `~/.cursor` 的 Cursor 用户 profile 同步到 GitHub �
    - 去掉前后 `-`，并避免分支名为空
 5. 提交暂存目录内容。
 6. 推送到上一步得到的分支名。
-7. 输出结果给用户：给出仓库链接、分支名，以及本次上传的文件/目录清单（至少包含 `rules/`、`skills/`、`mcp.json`、`extensions/extensions.json`、`plugins` 下的 json 清单文件）。
+7. 输出结果给用户：给出仓库链接、分支名，以及本次上传的文件/目录清单。
 
 
-注意：不要格式化 json 文件，保持原格式。
+**注意：不要格式化任何文件，保持原格式。**
+
 ## 输出核对清单
 
 - 仓库与分支：`cursor-user-config` + 分支名（来自 `whoami` 清洗）
-- 上传内容：`rules/`、`skills/`、`commands/`、`agents/`、`hooks/`、`mcp.json`、`extensions/extensions.json`、`plugins` 的 json 清单文件
+- 上传内容：`rules/`、`skills/`、`commands/`、`agents/`、`hooks/`、`mcp.json`、`extensions`、`plugins` 清单文件
 - 安全性：对所有内容中可能包含密钥的都进行脱敏

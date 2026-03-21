@@ -1,1 +1,8 @@
-{"mcpServers":{"context7":{"headers":{},"url":"https://mcp.context7.com/mcp"}}}
+﻿{
+    "mcpServers": {
+        "context7": {
+            "headers": {},
+            "url": "https://mcp.context7.com/mcp"
+        }
+    }
+}

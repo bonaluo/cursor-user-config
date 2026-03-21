@@ -1,6 +1,6 @@
 ---
 name: sync-cursor-user-profile
-description: 将本机 `~/.cursor` 的 Cursor 用户 profile 同步到 GitHub 仓库 `cursor-user-config`（分支名由 `whoami` 清洗后的结果生成），并仅上传 `rules/`、`skills/`、`commands/`、`agents/`、`hooks/`，以及与 `mcp.json + extensions/extensions.json + plugins` 相关的“列表类 json 清单”，并对敏感内容做脱敏。当用户提出“同步/导出 Cursor 用户 profile 到 GitHub”时使用。
+description: 将本机 `~/.cursor` 的 Cursor 用户 profile 同步到 GitHub 仓库 `cursor-user-config`（分支名由 `whoami` 清洗后的结果生成），并仅上传 `rules/`、`skills/`、`commands/`、`agents/`、`hooks/`、`mcp.json`，`.gitignore`，以及通过脚本提取的 `extensions-list.json` 列表、`plugins-list.json` 列表，，并对敏感内容做脱敏。当用户提出“同步/导出 Cursor 用户 profile 到 GitHub”时使用。
 ---
 
 # 同步 Cursor 用户 Profile（GitHub）
@@ -18,9 +18,9 @@ description: 将本机 `~/.cursor` 的 Cursor 用户 profile 同步到 GitHub �
    - `commands/`
    - `agents/`
    - `hooks/`
-   - `mcp.json`（后续在暂存目录里先脱敏）
-   - `extensions/extensions.json`
-   - `plugins/` 中“列表类 json 文件”（只拷贝 json 清单文件，不拷贝其它大目录内容）
+   - `mcp.json`
+   - `.gitignore` 文件
+   - 通过 `scripts\Convert-ExtensionsJson.ps1` 脚本提取的 `extensions-list.json`
 3. 在暂存目录内敏感内容做脱敏：把疑似敏感字段的值替换为固定占位符（例如 `***`），并确保文件仍能被解析为 JSON。
 4. 生成分支名：
    - 取 `whoami` 输出

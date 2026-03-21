@@ -1,0 +1,12 @@
+*
+!.gitignore
+!rules/
+!commands/
+!skills/
+!agents/
+!hooks/
+!plugins/
+!extensions/
+!mcp.json
+!extensions/extensions-list.json
+!plugins/plugins-list.json

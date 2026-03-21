@@ -1,6 +1,6 @@
 ---
 name: sync-cursor-user-profile
-description: 将本机 `~/.cursor` 的 Cursor 用户 profile 同步到 GitHub 仓库 `cursor-user-config`（分支名由 `whoami` 清洗后的结果生成），并仅上传 `rules/`、`skills/`、`commands/`、`agents/`、`hooks/`，以及与 `mcp.json + extensions/extensions.json + plugins` 相关的“列表类 json 清单”（对 `mcp.json` 做脱敏）。当用户提出“同步/导出 Cursor 用户 profile 到 GitHub”时使用。
+description: 将本机 `~/.cursor` 的 Cursor 用户 profile 同步到 GitHub 仓库 `cursor-user-config`（分支名由 `whoami` 清洗后的结果生成），并仅上传 `rules/`、`skills/`、`commands/`、`agents/`、`hooks/`，以及与 `mcp.json + extensions/extensions.json + plugins` 相关的“列表类 json 清单”，并对敏感内容做脱敏。当用户提出“同步/导出 Cursor 用户 profile 到 GitHub”时使用。
 ---
 
 # 同步 Cursor 用户 Profile（GitHub）
